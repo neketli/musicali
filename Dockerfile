@@ -8,9 +8,9 @@ FROM base AS builder
 WORKDIR /src
 
 COPY . .
-RUN npm ci
+RUN pnpm ci
 ENV NODE_OPTIONS=--max-old-space-size=2500
-RUN npm run build . --dotenv .env
+RUN pnpm run build . --dotenv .env
 
 FROM base AS production
 WORKDIR /app

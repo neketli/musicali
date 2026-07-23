@@ -1,0 +1,15 @@
+packages:
+  - '.'
+
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  unrs-resolver: true
+
+minimumReleaseAgeExclude:
+  - '@nuxtjs/seo@5.3.6'
+  - nuxtseo-shared@5.3.6
+
+overrides:
+  sharp: ^0.35.0
+  esbuild: '>=0.28.1'

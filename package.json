@@ -20,11 +20,12 @@
     "@nuxtjs/seo": "^5.3.6",
     "@nuxtjs/tailwindcss": "^6.14.0",
     "@tailwindcss/typography": "^0.5.19",
+    "@takumi-rs/core": "^2.4.1",
     "@vee-validate/rules": "^4.15.1",
     "@vueuse/core": "^14.2.1",
     "@vueuse/nuxt": "^14.2.1",
     "aws4fetch": "^1.0.20",
-    "better-sqlite3": "^12.6.2",
+    "better-sqlite3": "^13.0.1",
     "keen-slider": "^6.8.6",
     "nuxt": "^4.3.1",
     "nuxt-studio": "^1.3.2",
@@ -33,9 +34,15 @@
     "vue-multiselect": "^3.4.0",
     "zod": "^4.3.6"
   },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=11.0.0"
+  },
+  "packageManager": "pnpm@11.11.0",
   "devDependencies": {
+    "@iconify-json/line-md": "^1.2.16",
     "@stylistic/eslint-plugin": "^5.9.0",
-    "@types/node": "^25.3.2",
+    "@types/node": "^26.1.1",
     "@typescript-eslint/eslint-plugin": "^8.56.0",
     "@typescript-eslint/parser": "^8.56.0",
     "eslint": "^9.39.3",

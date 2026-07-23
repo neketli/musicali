@@ -17,7 +17,7 @@ Nuxt Content application built with Nuxt framework.
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) (v22 or higher)
-- Package manager: `npm`, `pnpm`, `yarn`, or `bun`
+- Package manager: `pnpm`
 
 ### Installation
 
@@ -29,8 +29,8 @@ Nuxt Content application built with Nuxt framework.
 
 2. **Install dependencies**
    ```bash
-   # npm
-   npm install
+   # pnpm
+   pnpm install
    ```
 
 3. **Set up environment variables**
@@ -43,15 +43,15 @@ Nuxt Content application built with Nuxt framework.
 Start the development server on `http://localhost:3000`:
 
 ```bash
-# npm
-npm run dev
+# pnpm
+pnpm run dev
 ```
 
 Build the application for production:
 
 ```bash
-# npm
-npm run build
+# pnpm
+pnpm run build
 ```
 
 Preview production build locally:

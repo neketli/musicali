@@ -1,5 +1,6 @@
 // @ts-check
 import stylistic from '@stylistic/eslint-plugin'
+import tsPlugin from '@typescript-eslint/eslint-plugin'
 import withNuxt from './.nuxt/eslint.config.mjs'
 
 export default withNuxt(
@@ -23,6 +24,9 @@ export default withNuxt(
             '.data/',
             'package-lock.json',
         ],
+        plugins: {
+            '@typescript-eslint': tsPlugin,
+        },
         rules: {
             // Vue specific rules
             'vue/multi-word-component-names': 'off',
@@ -100,15 +104,6 @@ export default withNuxt(
                 },
             }],
             '@stylistic/object-property-newline': 'error',
-        },
-    },
-    {
-    // Additional configuration for TypeScript files
-        files: ['**/*.ts', '**/*.vue'],
-        languageOptions: {
-            parserOptions: {
-                parser: '@typescript-eslint/parser',
-            },
         },
     },
 )
