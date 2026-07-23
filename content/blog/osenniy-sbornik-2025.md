@@ -2,7 +2,7 @@
 title: Осенний сборник 2025
 description: Музыкально-развивающий комплект для детей от 2 до 5 лет
 cover: images/gradient-autumn-background_52683-67731.jpg.avif
-coverAlt: осенний сборник
+coverAlt: Осенний сборник
 publishedAt: 2026-03-01
 seo:
   title: Осенний сборник 2025
