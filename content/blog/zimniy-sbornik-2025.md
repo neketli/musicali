@@ -25,7 +25,7 @@ tags:
 - текстовые карточки для удобного разучивания
 - видео-примеры исполнения
 
-:video{autoplay controls loop muted playsinline src="/media/video/zima2025.webm" width="700"}
+:video{autoplay controls loop muted src="/media/video/zima2025.webm" width="700"}
 
 **Чем полезен сборник:**
 

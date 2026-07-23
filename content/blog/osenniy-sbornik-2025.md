@@ -1,11 +1,9 @@
 ---
 title: Осенний сборник 2025
+description: Музыкально-развивающий комплект упражнений на осеннюю тематику для детей от 2 до 5 лет
 cover: images/gradient-autumn-background_52683-67731.jpg.avif
 coverAlt: Осенний сборник
 publishedAt: 2026-03-01
-seo:
-  title: Осенний сборник 2025
-  description: Музыкально-развивающий комплект упражнений на осеннюю тематику для детей от 2 до 5 лет
 tags:
   - песни
   - упражнения
@@ -22,7 +20,7 @@ tags:
 - **видео-примеры**
 - **рабочие листы с заданиями**
 
-:video{autoplay controls muted playsinline src="/media/video/osen.webm" width="700"}
+:video{autoplay controls loop muted src="/media/video/osen.webm" width="700"}
 
 > **Особенности сборника:** легко адаптировать под свои задачи, менять формат подачи под возраст и уровень детей
 

@@ -23,7 +23,7 @@ tags:
 - рабочие листы с картинками
 - видео-примеры выполнения
 
-:video{autoplay controls muted playsinline poster="images/IMG_3632.MOV" src="/materials.webm" width="700"}
+:video{autoplay controls loop muted poster="images/IMG_3632.MOV" src="/materials.webm" width="700"}
 
 Ребёнок слушает музыку и смотрит на иллюстрации в рабочем листе. В нужный момент он должен **ритмично попасть по картинке** - хлопнуть, показать жест или выполнить движение. Так музыка соединяется с изображением и движением.
 
