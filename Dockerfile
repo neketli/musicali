@@ -8,7 +8,8 @@ FROM base AS builder
 WORKDIR /src
 
 COPY . .
-RUN pnpm ci
+RUN corepack enable && corepack prepare --activate
+RUN pnpm install --frozen-lockfile
 ENV NODE_OPTIONS=--max-old-space-size=2500
 RUN pnpm run build . --dotenv .env
 
