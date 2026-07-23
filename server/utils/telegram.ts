@@ -36,6 +36,8 @@ export async function sendTelegramNotification(data: ContactFormData): Promise<v
         console.log('Telegram notification sent:', response)
     } catch (error) {
         console.error('Failed to send Telegram notification:', error)
-        throw new Error('Failed to send notification to Telegram')
+        throw new Error('Failed to send notification to Telegram', {
+            cause: error,
+        })
     }
 }

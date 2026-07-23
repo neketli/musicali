@@ -1,12 +1,9 @@
 ---
 title: Зимний сборник 2025
-description: Музыкальный сборник зимней тематики для детей 2–7 лет
 cover: images/2019000000019-1024x576-MM-80.webp
 coverAlt: Описание изображения
+description: Музыкальный сборник зимней тематики для детей 2–7 лет
 publishedAt: 2026-03-01
-seo:
-  title: Зимний сборник 2025
-  description: Музыкальный сборник зимней тематики для детей 2–7 лет
 tags:
   - песни
   - упражнения
@@ -28,7 +25,7 @@ tags:
 - текстовые карточки для удобного разучивания
 - видео-примеры исполнения
 
-:video{autoplay playsinline controls loop muted src="/media/video/zima2025.webm" width="700"}
+:video{autoplay controls loop muted playsinline src="/media/video/zima2025.webm" width="700"}
 
 **Чем полезен сборник:**
 
