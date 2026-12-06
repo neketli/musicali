@@ -43,20 +43,32 @@
                 >
                     Теги
                 </label>
-                <VueMultiselect
-                    id="tags"
-                    v-model="selectedTags"
-                    :options="allTags"
-                    :multiple="true"
-                    :close-on-select="false"
-                    :clear-on-select="false"
-                    :preserve-search="false"
-                    placeholder="Выберите теги"
-                    :internal-search="true"
-                    :show-labels="false"
-                    :allow-empty="true"
-                    @update:model-value="handleSelectTag"
-                />
+                <ClientOnly>
+                    <VueMultiselect
+                        id="tags"
+                        v-model="selectedTags"
+                        :options="allTags"
+                        :multiple="true"
+                        :close-on-select="false"
+                        :clear-on-select="false"
+                        :preserve-search="false"
+                        placeholder="Выберите теги"
+                        :internal-search="true"
+                        :show-labels="false"
+                        :allow-empty="true"
+                        @update:model-value="handleSelectTag"
+                    />
+                    <template #fallback>
+                        <div class="multiselect">
+                            <div class="multiselect__select" />
+                            <div class="multiselect__tags">
+                                <div class="multiselect__placeholder">
+                                    Выберите теги
+                                </div>
+                            </div>
+                        </div>
+                    </template>
+                </ClientOnly>
             </div>
 
             <!-- Date Filter -->
@@ -68,20 +80,32 @@
                     Период
                 </label>
 
-                <VueMultiselect
-                    id="date"
-                    v-model="selectedDateOption"
-                    :options="dateOptions"
-                    :clear-on-select="false"
-                    :preserve-search="false"
-                    label="label"
-                    track-by="value"
-                    placeholder="Выберите период"
-                    :internal-search="true"
-                    :show-labels="false"
-                    :allow-empty="true"
-                    @update:model-value="handleSelectDateOption"
-                />
+                <ClientOnly>
+                    <VueMultiselect
+                        id="date"
+                        v-model="selectedDateOption"
+                        :options="dateOptions"
+                        :clear-on-select="false"
+                        :preserve-search="false"
+                        label="label"
+                        track-by="value"
+                        placeholder="Выберите период"
+                        :internal-search="true"
+                        :show-labels="false"
+                        :allow-empty="true"
+                        @update:model-value="handleSelectDateOption"
+                    />
+                    <template #fallback>
+                        <div class="multiselect">
+                            <div class="multiselect__select" />
+                            <div class="multiselect__tags">
+                                <div class="multiselect__placeholder">
+                                    Выберите период
+                                </div>
+                            </div>
+                        </div>
+                    </template>
+                </ClientOnly>
             </div>
         </div>
 
